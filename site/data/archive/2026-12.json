@@ -1,0 +1,23 @@
+[
+  {
+    "analysis": null,
+    "collected_at": "2026-12-02T08:08:04.490349+00:00",
+    "development": false,
+    "excerpt": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+    "id": "bfb1b3e16a199eeed1283dd5",
+    "original_title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+    "published_at": "2026-12-01T21:00:00+00:00",
+    "sources": [
+      {
+        "name": "美联储官方新闻",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+      }
+    ],
+    "topics": [
+      "us"
+    ],
+    "updated_at": "2026-12-02T08:08:04.490357+00:00",
+    "version": "545938598972dd9e95b1e4ce",
+    "weight": 7
+  }
+]
