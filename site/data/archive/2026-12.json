@@ -1,6 +1,27 @@
 [
   {
     "analysis": null,
+    "collected_at": "2026-12-03T10:17:35.970446+00:00",
+    "development": false,
+    "excerpt": "Real gross domestic product (GDP) increased in 2,131 counties, decreased in 947 counties, and was unchanged in 37 counties in 2025. County-level changes ranged from a 127.2 percent increase in Esmeralda County, NV, to a 32.4 percent decline in Haskell County, KS.  Personal income, in current dollars, increased in 3,087 counties, and decreased in 28 counties in 2025. County-level changes ranged fro",
+    "id": "92d357909e1596b194736047",
+    "original_title": "GDP by County and Personal Income by County, 2025",
+    "published_at": "2026-12-02T13:30:00+00:00",
+    "sources": [
+      {
+        "name": "美国经济分析局 BEA",
+        "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025"
+      }
+    ],
+    "topics": [
+      "us"
+    ],
+    "updated_at": "2026-12-03T10:17:35.970449+00:00",
+    "version": "eae9fc7f2f8b9d6ed6e70961",
+    "weight": 7
+  },
+  {
+    "analysis": null,
     "collected_at": "2026-12-02T08:08:04.490349+00:00",
     "development": false,
     "excerpt": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
