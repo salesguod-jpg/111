@@ -2,21 +2,21 @@
   "attempts": {},
   "feeds": {
     "bea": {
-      "checked_at": "2026-12-03T10:17:35.721733+00:00",
+      "checked_at": "2026-12-04T23:09:29.138095+00:00",
       "etag": "\"e434ec3c6182dd1:0\"",
-      "last_success": "2026-12-03T10:17:35.970595+00:00",
+      "last_success": "2026-12-04T23:09:29.463225+00:00",
       "modified": "Wed, 02 Dec 2026 13:30:03 GMT"
     },
     "fed": {
-      "checked_at": "2026-12-03T10:17:35.591858+00:00",
-      "etag": "W/\"523c43f8d681dd1:0\"",
-      "last_success": "2026-12-03T10:17:35.665751+00:00",
-      "modified": "Tue, 01 Dec 2026 21:00:17 GMT"
+      "checked_at": "2026-12-04T23:09:28.970992+00:00",
+      "etag": "W/\"f51cba63684dd1:0\"",
+      "last_success": "2026-12-04T23:09:29.042167+00:00",
+      "modified": "Fri, 04 Dec 2026 21:30:15 GMT"
     },
     "fed_monetary": {
-      "checked_at": "2026-12-03T10:17:35.665766+00:00",
+      "checked_at": "2026-12-04T23:09:29.042180+00:00",
       "etag": "W/\"de8654b467cdd1:0\"",
-      "last_success": "2026-12-03T10:17:35.721722+00:00",
+      "last_success": "2026-12-04T23:09:29.138063+00:00",
       "modified": "Tue, 24 Nov 2026 19:00:17 GMT"
     }
   },
@@ -57,7 +57,8 @@
     "e589a1e1c99ea10e62c21fe5": "33db4de6b7961ae9c8fa18c5",
     "ebcc18ee02d95aa3ed7f33b5": "2e148a227f5fde602ba6cc88",
     "ed83cb0bc28656a36c6f39d9": "ce7c577a99ff8b7760065b95",
-    "ee53adbaa022cb629b983f02": "5142fc0d58a78cc62491bae5"
+    "ee53adbaa022cb629b983f02": "5142fc0d58a78cc62491bae5",
+    "f2cef3cdd1efe5a09058d290": "355cf4c1f8b1e63713f6a352"
   },
   "usage": {}
 }

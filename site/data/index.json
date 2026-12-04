@@ -8,6 +8,26 @@
   "events": [
     {
       "analysis": null,
+      "collected_at": "2026-12-04T23:09:29.041872+00:00",
+      "development": false,
+      "excerpt": "Federal Reserve Board announces approval of application by First Bancorp",
+      "id": "f2cef3cdd1efe5a09058d290",
+      "original_title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "published_at": "2026-12-04T21:30:00+00:00",
+      "sources": [
+        {
+          "name": "美联储官方新闻",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
+        }
+      ],
+      "topics": [
+        "us"
+      ],
+      "updated_at": "2026-12-04T23:09:29.041877+00:00",
+      "weight": 7
+    },
+    {
+      "analysis": null,
       "collected_at": "2026-12-03T10:17:35.970446+00:00",
       "development": false,
       "excerpt": "Real gross domestic product (GDP) increased in 2,131 counties, decreased in 947 counties, and was unchanged in 37 counties in 2025. County-level changes ranged from a 127.2 percent increase in Esmeralda County, NV, to a 32.4 percent decline in Haskell County, KS.  Personal income, in current dollars, increased in 3,087 counties, and decreased in 28 counties in 2025. County-level changes ranged fro",
