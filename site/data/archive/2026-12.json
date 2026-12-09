@@ -1,6 +1,27 @@
 [
   {
     "analysis": null,
+    "collected_at": "2026-12-09T19:03:41.209117+00:00",
+    "development": false,
+    "excerpt": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+    "id": "0d243129797917448a461496",
+    "original_title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+    "published_at": "2026-12-09T19:00:00+00:00",
+    "sources": [
+      {
+        "name": "美联储官方新闻",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+      }
+    ],
+    "topics": [
+      "us"
+    ],
+    "updated_at": "2026-12-09T19:03:41.209119+00:00",
+    "version": "fb8173a8a0ed550e91910aa4",
+    "weight": 7
+  },
+  {
+    "analysis": null,
     "collected_at": "2026-12-08T20:49:16.488567+00:00",
     "development": false,
     "excerpt": "The U.S. goods and services trade deficit increased in October 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit increased from $104.5 billion in September (revised) to $120.3 billion in October, as imports increased more than exports. The goods deficit increased $14.6 billion in October to $150.3 billion. The services surplus decreased $1.2 billion in ",
@@ -19,6 +40,27 @@
     ],
     "updated_at": "2026-12-08T20:49:16.488572+00:00",
     "version": "ffdba9936e41c6ee6efc98a2",
+    "weight": 7
+  },
+  {
+    "analysis": null,
+    "collected_at": "2026-12-09T19:03:41.208994+00:00",
+    "development": false,
+    "excerpt": "Federal Reserve issues FOMC statement",
+    "id": "8855bc9babf29b29ce20c7e5",
+    "original_title": "Federal Reserve issues FOMC statement",
+    "published_at": "2026-12-09T19:00:00+00:00",
+    "sources": [
+      {
+        "name": "美联储官方新闻",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      }
+    ],
+    "topics": [
+      "us"
+    ],
+    "updated_at": "2026-12-09T19:03:41.209001+00:00",
+    "version": "72c655c7f7d853fa0f790bf0",
     "weight": 7
   },
   {
