@@ -1,11 +1,11 @@
 {
-  "actual_run_at": "2026-12-10T08:14:16.655183+00:00",
+  "actual_run_at": "2026-12-11T01:38:39.691030+00:00",
   "ai_calls": 0,
   "ai_mode": "disabled",
   "last_ai_at": null,
-  "last_success_at": "2026-12-10T08:14:16.996563+00:00",
-  "new_articles": 0,
-  "new_events": 0,
+  "last_success_at": "2026-12-11T01:38:39.841479+00:00",
+  "new_articles": 1,
+  "new_events": 1,
   "registry": [
     {
       "enabled": true,
@@ -112,19 +112,23 @@
       "url": "https://www.bsp.gov.ph/"
     }
   ],
-  "scheduled_at": "2026-12-10T08:07:00+00:00",
+  "scheduled_at": "2026-12-11T01:37:00+00:00",
   "scheduled_at_is_estimate": true,
   "sources": {
     "bea": {
-      "last_success": "2026-12-10T08:14:16.996027+00:00",
-      "state": "not_modified"
+      "accepted": 1,
+      "entries": 51,
+      "last_success": "2026-12-11T01:38:39.841202+00:00",
+      "state": "ok"
     },
     "fed": {
-      "last_success": "2026-12-10T08:14:16.706987+00:00",
-      "state": "not_modified"
+      "accepted": 0,
+      "entries": 20,
+      "last_success": "2026-12-11T01:38:39.733894+00:00",
+      "state": "ok"
     },
     "fed_monetary": {
-      "last_success": "2026-12-10T08:14:16.725003+00:00",
+      "last_success": "2026-12-11T01:38:39.752241+00:00",
       "state": "not_modified"
     }
   },

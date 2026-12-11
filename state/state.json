@@ -2,21 +2,21 @@
   "attempts": {},
   "feeds": {
     "bea": {
-      "checked_at": "2026-12-10T08:14:16.725029+00:00",
-      "etag": "\"b55bb43a1887dd1:0\"",
-      "last_success": "2026-12-10T08:14:16.996027+00:00",
-      "modified": "Tue, 08 Dec 2026 13:30:02 GMT"
+      "checked_at": "2026-12-11T01:38:39.752255+00:00",
+      "etag": "\"5014848eaa88dd1:0\"",
+      "last_success": "2026-12-11T01:38:39.841202+00:00",
+      "modified": "Thu, 10 Dec 2026 13:30:00 GMT"
     },
     "fed": {
-      "checked_at": "2026-12-10T08:14:16.655226+00:00",
-      "etag": "W/\"fc88597ff88dd1:0\"",
-      "last_success": "2026-12-10T08:14:16.706987+00:00",
-      "modified": "Wed, 09 Dec 2026 19:00:03 GMT"
+      "checked_at": "2026-12-11T01:38:39.691067+00:00",
+      "etag": "W/\"db39c388c688dd1:0\"",
+      "last_success": "2026-12-11T01:38:39.733894+00:00",
+      "modified": "Thu, 10 Dec 2026 16:50:17 GMT"
     },
     "fed_monetary": {
-      "checked_at": "2026-12-10T08:14:16.707022+00:00",
+      "checked_at": "2026-12-11T01:38:39.733907+00:00",
       "etag": "W/\"5878667ff88dd1:0\"",
-      "last_success": "2026-12-10T08:14:16.725003+00:00",
+      "last_success": "2026-12-11T01:38:39.752241+00:00",
       "modified": "Wed, 09 Dec 2026 19:00:03 GMT"
     }
   },
@@ -30,6 +30,7 @@
     "2bae0dc9f043ef9596120d48": "e632b2018d026e6cc3ab1dfe",
     "2d126dcc2a0a42d34ad94001": "68df5c2c2faaa597600514b9",
     "325a2d06cee138cc11ca9d61": "c9c20906585dceee9d5297ed",
+    "4090e641722bfae2f5288e08": "6900bddb226e98ff4523fe46",
     "41690a4ebc45cddae668868f": "15b6eef64356dded65a8b09e",
     "4277ab8b356914d426eefc50": "236d707674b3ed8cf1bef515",
     "4831fe84d950aaad2046ee74": "f093610265cc0fec03656eb4",
@@ -48,6 +49,7 @@
     "92d357909e1596b194736047": "eae9fc7f2f8b9d6ed6e70961",
     "94f4c2579d3ff5b5c9fa920e": "98d502e9abb9a5fdf261388a",
     "9cc53e9eda9e7cde36049753": "e2e6ba97b38ad3718c62b854",
+    "9ce4ebd9066d7f81c2ed4da7": "7a1a38990faa03373c500efd",
     "a0c3e1be77e8b5a27f797ac2": "72c655c7f7d853fa0f790bf0",
     "a27da5e95d17f65a053f301b": "67d30a8b9f79c5fb7c2e5aa7",
     "aeb9f5365fde19f44e2313c2": "c19485312c0ae42f5166cb64",
