@@ -8,6 +8,26 @@
   "events": [
     {
       "analysis": null,
+      "collected_at": "2026-12-11T17:10:48.629695+00:00",
+      "development": false,
+      "excerpt": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "id": "0a82cc59f42bc87cd5bee579",
+      "original_title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "published_at": "2026-12-11T16:00:00+00:00",
+      "sources": [
+        {
+          "name": "美联储官方新闻",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
+        }
+      ],
+      "topics": [
+        "us"
+      ],
+      "updated_at": "2026-12-11T17:10:48.629700+00:00",
+      "weight": 7
+    },
+    {
+      "analysis": null,
       "collected_at": "2026-12-11T01:38:39.841024+00:00",
       "development": false,
       "excerpt": "Real personal consumption expenditures (PCE) by state increased in 47 states and the District of Columbia in 2025, with the percent change ranging from 5.6 percent in Florida to –0.1 percent in Nebraska and Utah and remained unchanged in South Dakota. Real PCE for the nation increased 2.6 percent in 2025. \n Real personal income increased in 47 states and the District of Columbia in 2025, with the ",
