@@ -128,6 +128,27 @@
   },
   {
     "analysis": null,
+    "collected_at": "2026-12-17T22:31:28.895566+00:00",
+    "development": false,
+    "excerpt": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+    "id": "8180dba282188de889496521",
+    "original_title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+    "published_at": "2026-12-17T20:30:00+00:00",
+    "sources": [
+      {
+        "name": "美联储官方新闻",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
+      }
+    ],
+    "topics": [
+      "us"
+    ],
+    "updated_at": "2026-12-17T22:31:28.895568+00:00",
+    "version": "54e7c891a91987b78bc29f15",
+    "weight": 7
+  },
+  {
+    "analysis": null,
     "collected_at": "2026-12-09T19:03:41.208994+00:00",
     "development": false,
     "excerpt": "Federal Reserve issues FOMC statement",
