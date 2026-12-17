@@ -8,6 +8,46 @@
   "events": [
     {
       "analysis": null,
+      "collected_at": "2026-12-17T18:40:04.600032+00:00",
+      "development": false,
+      "excerpt": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "id": "1908d4b44d849fd5465a8b5b",
+      "original_title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "published_at": "2026-12-17T16:00:00+00:00",
+      "sources": [
+        {
+          "name": "美联储官方新闻",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm"
+        }
+      ],
+      "topics": [
+        "us"
+      ],
+      "updated_at": "2026-12-17T18:40:04.600038+00:00",
+      "weight": 7
+    },
+    {
+      "analysis": null,
+      "collected_at": "2026-12-17T18:40:04.600565+00:00",
+      "development": false,
+      "excerpt": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "id": "716d09a45ee613454462f4ec",
+      "original_title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "published_at": "2026-12-17T16:00:00+00:00",
+      "sources": [
+        {
+          "name": "美联储官方新闻",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
+        }
+      ],
+      "topics": [
+        "us"
+      ],
+      "updated_at": "2026-12-17T18:40:04.600571+00:00",
+      "weight": 7
+    },
+    {
+      "analysis": null,
       "collected_at": "2026-12-11T17:10:48.629695+00:00",
       "development": false,
       "excerpt": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",

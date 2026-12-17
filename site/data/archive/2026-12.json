@@ -43,6 +43,27 @@
   },
   {
     "analysis": null,
+    "collected_at": "2026-12-17T18:40:04.600032+00:00",
+    "development": false,
+    "excerpt": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+    "id": "1908d4b44d849fd5465a8b5b",
+    "original_title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+    "published_at": "2026-12-17T16:00:00+00:00",
+    "sources": [
+      {
+        "name": "美联储官方新闻",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm"
+      }
+    ],
+    "topics": [
+      "us"
+    ],
+    "updated_at": "2026-12-17T18:40:04.600038+00:00",
+    "version": "5e4c12a64cea41acdb2b8ebc",
+    "weight": 7
+  },
+  {
+    "analysis": null,
     "collected_at": "2026-12-11T01:38:39.841024+00:00",
     "development": false,
     "excerpt": "Real personal consumption expenditures (PCE) by state increased in 47 states and the District of Columbia in 2025, with the percent change ranging from 5.6 percent in Florida to –0.1 percent in Nebraska and Utah and remained unchanged in South Dakota. Real PCE for the nation increased 2.6 percent in 2025. \n Real personal income increased in 47 states and the District of Columbia in 2025, with the ",
@@ -82,6 +103,27 @@
     ],
     "updated_at": "2026-12-08T20:49:16.488572+00:00",
     "version": "ffdba9936e41c6ee6efc98a2",
+    "weight": 7
+  },
+  {
+    "analysis": null,
+    "collected_at": "2026-12-17T18:40:04.600565+00:00",
+    "development": false,
+    "excerpt": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+    "id": "716d09a45ee613454462f4ec",
+    "original_title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+    "published_at": "2026-12-17T16:00:00+00:00",
+    "sources": [
+      {
+        "name": "美联储官方新闻",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
+      }
+    ],
+    "topics": [
+      "us"
+    ],
+    "updated_at": "2026-12-17T18:40:04.600571+00:00",
+    "version": "c5c7d78373b004db42f4a7e2",
     "weight": 7
   },
   {
